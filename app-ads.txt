@@ -1,0 +1,2 @@
+# 把 pub-0000000000000000 換成你 AdMob 帳號的發布商 ID（AdMob → 設定 → 帳戶資訊）
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
