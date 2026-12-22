@@ -26,6 +26,7 @@
 | 日曆記事 | https://vgjfmn.github.io/daynote/ | …/daynote/privacy.html |
 | 資料夾整理 | https://vgjfmn.github.io/folders/ | …/folders/privacy.html |
 | 美食景點收藏 | https://vgjfmn.github.io/spots/ | …/spots/privacy.html |
+| 隨心漫步 RoamPace | https://vgjfmn.github.io/roampace/ | …/roampace/privacy.html（另有 terms.html） |
 
 我命由我另有使用條款：https://vgjfmn.github.io/ownfate/terms.html
 
